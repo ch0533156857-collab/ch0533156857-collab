@@ -1,16 +1,20 @@
-## Hi there 👋
+# היי, אני חיה בביוף 👋
 
-<!--
-**ch0533156857-collab/ch0533156857-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-Stack Developer | AI/LLM**
 
-Here are some ideas to get you started:
+מפתחת עם ניסיון ב-RAG, Agents ו-LLM, לצד Full-Stack עם C#/.NET, React ו-Angular.
+ממוצע 94 | הנדסאי תוכנה קמא-טק
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+**AI/LLM:** Python · LangChain · RAG · Embeddings · OpenAI API · Scikit-Learn
+
+**Backend:** C# · .NET Core · Node.js · RESTful API
+
+**Frontend:** React · Angular · TypeScript
+
+**Tools:** Docker · AWS · Pinecone · MongoDB · Git
+
+---
+
+📫 Ch0533156857@gmail.com
